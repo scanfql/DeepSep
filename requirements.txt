@@ -1,0 +1,15 @@
+torch>=2.0.0
+torchaudio
+streamlit
+matplotlib
+numpy<2.0.0
+scipy
+pandas
+librosa
+tqdm
+modelscope
+addict
+oss2
+opencv-python
+pyyaml
+datasets
